@@ -1,0 +1,6 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="3DCCB7F0-24C1-34E0-80B3-11F3B7D447A3" name="Administrador" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="9A90F7B8-FA55-14B2-3EB9-01ABB9CA7DF7" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="D576646F-419E-ED05-BE7E-CD9F601CCA2F" name="Refeicao" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="9A90F7B8-FA55-14B2-3EB9-01ABB9CA7DF7" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="3EA1A361-AE7E-A018-39EC-7BBFC9998628" name="Usuario" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="9A90F7B8-FA55-14B2-3EB9-01ABB9CA7DF7" propertySourceId="" propertyTargetId=""/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>

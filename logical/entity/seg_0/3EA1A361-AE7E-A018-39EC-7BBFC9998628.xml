@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3EA1A361-AE7E-A018-39EC-7BBFC9998628" name="Usuario">
+<createdBy>samue</createdBy>
+<createdTime>2025-12-01 19:55:27 UTC</createdTime>
+<ownerDesignName>ADR</ownerDesignName>
+<engineerTo>
+<item key="7F323D55-D2D2-D2BF-5F32-3F662F3FC9D5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Usuario" id="67E953EE-0A2C-4B01-EC52-E6A4C842D090">
+<createdBy>samue</createdBy>
+<createdTime>2025-12-01 19:56:06 UTC</createdTime>
+<ownerDesignName>ADR</ownerDesignName>
+<engineerTo>
+<item key="7F323D55-D2D2-D2BF-5F32-3F662F3FC9D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nome" id="E3CEF206-DCD6-C0F2-AE97-4DF7CCF9216A">
+<createdBy>samue</createdBy>
+<createdTime>2025-12-01 19:57:28 UTC</createdTime>
+<ownerDesignName>ADR</ownerDesignName>
+<engineerTo>
+<item key="7F323D55-D2D2-D2BF-5F32-3F662F3FC9D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Matricula" id="5592CADD-753C-EF68-B5F6-EEA80A15C792">
+<createdBy>samue</createdBy>
+<createdTime>2025-12-01 19:58:01 UTC</createdTime>
+<ownerDesignName>ADR</ownerDesignName>
+<engineerTo>
+<item key="7F323D55-D2D2-D2BF-5F32-3F662F3FC9D5" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Tipo" id="385A1F3D-C1B5-5F5A-C455-E5D90ADD93AE">
+<createdBy>samue</createdBy>
+<createdTime>2025-12-01 19:58:32 UTC</createdTime>
+<ownerDesignName>ADR</ownerDesignName>
+<engineerTo>
+<item key="7F323D55-D2D2-D2BF-5F32-3F662F3FC9D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Status" id="4D142D81-653C-18AD-7282-5CFC0797B0E1">
+<createdBy>samue</createdBy>
+<createdTime>2025-12-01 19:59:24 UTC</createdTime>
+<ownerDesignName>ADR</ownerDesignName>
+<engineerTo>
+<item key="7F323D55-D2D2-D2BF-5F32-3F662F3FC9D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="21BE453D-7E36-90EA-D1E6-480EE83B069A" name="Usuario PK">
+<createdBy>samue</createdBy>
+<createdTime>2025-12-01 19:57:15 UTC</createdTime>
+<ownerDesignName>ADR</ownerDesignName>
+<engineerTo>
+<item key="7F323D55-D2D2-D2BF-5F32-3F662F3FC9D5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>67E953EE-0A2C-4B01-EC52-E6A4C842D090</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

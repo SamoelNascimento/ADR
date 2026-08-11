@@ -1,0 +1,46 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3DCCB7F0-24C1-34E0-80B3-11F3B7D447A3" name="Administrador">
+<createdBy>samue</createdBy>
+<createdTime>2025-12-01 20:06:10 UTC</createdTime>
+<ownerDesignName>ADR</ownerDesignName>
+<engineerTo>
+<item key="7F323D55-D2D2-D2BF-5F32-3F662F3FC9D5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_ADM" id="B697C798-5349-82BE-214C-DEEDF49BC410">
+<createdBy>samue</createdBy>
+<createdTime>2025-12-01 20:06:25 UTC</createdTime>
+<ownerDesignName>ADR</ownerDesignName>
+<engineerTo>
+<item key="7F323D55-D2D2-D2BF-5F32-3F662F3FC9D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7D5DE189-F342-175B-9796-571FBAA6C67B" name="Administrador PK">
+<createdBy>samue</createdBy>
+<createdTime>2025-12-01 20:07:53 UTC</createdTime>
+<ownerDesignName>ADR</ownerDesignName>
+<engineerTo>
+<item key="7F323D55-D2D2-D2BF-5F32-3F662F3FC9D5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B697C798-5349-82BE-214C-DEEDF49BC410</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
